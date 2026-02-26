@@ -1,0 +1,22 @@
+.profile-card {
+  text-align: center;
+}
+
+.avatar {
+  font-size: 88rpx;
+}
+
+.nickname {
+  margin-top: 12rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.menu-item {
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}

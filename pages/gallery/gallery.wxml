@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="section-title">热门作品</view>
+  <view class="grid">
+    <block wx:for="{{works}}" wx:key="id">
+      <view class="card work-card">
+        <view class="emoji">{{item.emoji}}</view>
+        <view class="work-title">{{item.title}}</view>
+        <view class="subtle">{{item.tag}}</view>
+      </view>
+    </block>
+  </view>
+</view>
