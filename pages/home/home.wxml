@@ -1,0 +1,18 @@
+<view class="container">
+  <view class="card banner">
+    <view class="title">欢迎来到拼豆工坊 ✨</view>
+    <view class="subtle">把创意拼成看得见的小确幸</view>
+    <view class="btn-primary cta" bindtap="goWorkshop">立即预约体验课</view>
+  </view>
+
+  <view class="section-title">本周推荐</view>
+  <block wx:for="{{featuredItems}}" wx:key="id">
+    <view class="card item-card">
+      <view class="item-header">
+        <text class="item-title">{{item.name}}</text>
+        <text class="price">¥{{item.price}}</text>
+      </view>
+      <view class="subtle">{{item.desc}}</view>
+    </view>
+  </block>
+</view>

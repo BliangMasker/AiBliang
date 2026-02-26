@@ -1,0 +1,13 @@
+<view class="container">
+  <view class="section-title">课程排期</view>
+  <block wx:for="{{classes}}" wx:key="id">
+    <view class="card class-card">
+      <view class="row">
+        <text class="name">{{item.name}}</text>
+        <text class="spots">余位 {{item.spots}}</text>
+      </view>
+      <view class="subtle">{{item.time}} · {{item.level}}</view>
+      <view class="btn-primary small-btn" data-id="{{item.id}}" bindtap="bookClass">预约</view>
+    </view>
+  </block>
+</view>

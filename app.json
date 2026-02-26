@@ -1,0 +1,39 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/workshop/workshop",
+    "pages/gallery/gallery",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "navigationBarTitleText": "拼豆工坊",
+    "navigationBarBackgroundColor": "#ff6b81",
+    "navigationBarTextStyle": "white",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#ff6b81",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/workshop/workshop",
+        "text": "课程"
+      },
+      {
+        "pagePath": "pages/gallery/gallery",
+        "text": "作品"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
